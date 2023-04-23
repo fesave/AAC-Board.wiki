@@ -39,7 +39,9 @@ The title of the screen can be "New board" or "Update board".
 
 ## Navigation
 Back key and Confirm/Cancel/Delete buttons will move back to [[BoardList screen|Application screens#BoardList screen]].
+
 Clicking on the board's thumbnail image will open the Select image screen.
+
 Clicking on Edit Cells button will open the [[EditBoardCells screen|Application screens#EditBoardCells screen]]. 
 
 
@@ -48,6 +50,7 @@ It allows updating the content of any cell of a specific board. It shows the boa
 
 ## Navigation
 Back key will move back to [[EditBoard screen|Application screens#EditBoard screen]].
+
 Clicking on any cell will open the EditCell screen.
 
 
@@ -64,9 +67,23 @@ The title of the screen can be "New cell" or "Update cell".
 - **Confirm** button: It saves changes to persistent memory.
 - **Cancel** button: It discards all the changes in the current screen.
 - Click on thumbnail: It opens Select image screen/dialog.
-- **Menu** > _Delete_: Deletes the current board
+- **Menu** > _Delete_: Deletes the current cell.
 
 ## Navigation
 Back key and Confirm/Cancel/Delete buttons will move back to [[EditBoardCells screen|Application screens#EditBoardCells screen]]. 
 
 Clicking on the cell's image will open the Select image screen.
+
+# Select Image screen
+It allows selecting an image from different sources:
+* Arasaac API
+* Camera
+* Local storage
+
+In the initial version of the app, only Arasaac API is supported and no image is stored locally on the device. The app just stores the URL to images in Arasaac server.
+
+## Navigation
+Back key or "Confirm"/"Cancel" buttons will go back to the calling screen with the data of the selected image. 
+
+
+
