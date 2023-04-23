@@ -16,6 +16,7 @@ The app is implemented in Kotlin according to these guidelines:
 
 # Sketches and screen flow
 Refer to [[Application Screens|Application screens]] section for a detailed description.
+
 [[https://user-images.githubusercontent.com/1650863/231194914-2b31fe7a-9f77-44ab-930c-804dde1082f3.png|alt="Sketches of app screens and flow between screens"]]
 [[https://user-images.githubusercontent.com/1650863/231194736-a161c17e-959b-421d-a285-fbb771eb21e1.png|alt="Sketches of app screens - continuation"]]
 
