@@ -7,4 +7,8 @@ The user can touch as many cells as she wants. Images are added to the output ba
 - **Menu** > _Boards_: opens Boardlist screen with all the boards defined in the app.
 
 # Boardlist screen
-
+It shows the list of boards. Every item in the list shows a small thumbnail and a name. The currently selected board (e.g. the now displayed in the main screen) is highlighted with a small sign (e.g. a star or a tick)
+## Buttons
+- *FAB* with a + sign creates a new board 
+## Navigation
+Back key will move back to [[Main screen|Main scree]].
