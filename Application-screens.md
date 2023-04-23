@@ -4,12 +4,12 @@ The user can touch as many cells as she wants. Images are added to the output ba
 ## Buttons/menus
 - **Play** button: Speaks out the text currently shown in the output bar.
 - **Delete** button: Clears the content of the output bar.
-- **Menu** > _Boards_: opens [[BoardList screen|Application screens#BoardList screen]] with all the boards defined in the app.
+- **Menu** > _Boards_: opens [[BoardList screen|Application screens#BoardList screen]] with all the boards defined in the app. 
 
 # BoardList screen
 It shows the list of boards. Every item in the list shows a small thumbnail and a name. 
 
-The currently selected board, i.e. the board displayed in the main screen, is highlighted with a small sign (e.g. a star or a tick)
+The currently selected board, i.e. the board displayed on the main screen, is highlighted with a small sign (e.g. a star or a tick)
 
 ## Buttons
 - **FAB** ('+' sign): It creates a new board 
@@ -34,13 +34,13 @@ The title of the screen can be "New board" or "Update board".
 - **Confirm** button: It saves changes to persistent memory.
 - **Cancel** button: It discards all the changes in the current screen.
 - **Edit Cells** button: It opens the EditBoardCells screen.
-- Click on thumbnail: It opens Select image screen/dialog.
+- Click on thumbnail: It opens [[SelectImage screen|Application screens#SelectImage screen]].
 - **Menu** > _Delete_: Deletes the current board
 
 ## Navigation
 Back key and Confirm/Cancel/Delete buttons will move back to [[BoardList screen|Application screens#BoardList screen]].
 
-Clicking on the board's thumbnail image will open the Select image screen.
+Clicking on the board's thumbnail image will open [[SelectImage screen|Application screens#SelectImage screen]].
 
 Clicking on Edit Cells button will open the [[EditBoardCells screen|Application screens#EditBoardCells screen]]. 
 
@@ -66,13 +66,13 @@ The title of the screen can be "New cell" or "Update cell".
 ## Buttons/menus
 - **Confirm** button: It saves changes to persistent memory.
 - **Cancel** button: It discards all the changes in the current screen.
-- Click on image: It opens Select image screen/dialog.
+- Click on image: It opens [[SelectImage screen|Application screens#SelectImage screen]].
 - **Menu** > _Delete_: Deletes the current cell.
 
 ## Navigation
 Back key and Confirm/Cancel/Delete buttons will move back to [[EditBoardCells screen|Application screens#EditBoardCells screen]]. 
 
-Clicking on the cell's image will open the Select image screen.
+Clicking on the cell's image will open the [[SelectImage screen|Application screens#SelectImage screen]].
 
 # SelectImage screen
 It allows selecting an image from different sources:
