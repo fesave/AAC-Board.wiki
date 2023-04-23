@@ -1,6 +1,6 @@
 * [[Main screen|Application screens#Main screen]]
 * [[BoardList screen|Application screens#BoardList screen]]
-* [[EditBoard screen|Application screensEditBoard screen]]
+* [[EditBoard screen|Application screens#EditBoard screen]]
 * [[EditBoardCells screen|Application screens#EditBoardCells screen]]
 * [[EditCell screen|Application screens#EditCell screen]]
 * [[SelectImage screen|Application screens#SelectImage screen]]
