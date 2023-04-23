@@ -2,7 +2,7 @@
 It display the currently selected board. When the user touches any cell, the associated image and text are copied to the output bar displayed on top.
 The user can touch as many cells as she wants. Images are added to the output bar sequentially.
 ## Buttons/menus
-- **Play button**: Soeaks out the text currently shown in the output bar.
+- **Play button**: Speaks out the text currently shown in the output bar.
 - **Delete button**: Clears the content of the output bar.
 - **Menu** > _Boards_: opens [[Boardlist screen|Application screens#Boardlist screen]] with all the boards defined in the app.
 
@@ -12,4 +12,13 @@ It shows the list of boards. Every item in the list shows a small thumbnail and 
 - *FAB* with a + sign creates a new board 
 ## Navigation
 Back key will move back to [[Main screen|Application screens#Main screen]].
-Clicking on the FAB button or on any board will move to the EditBoard screen.
+Clicking on the FAB button or on any board will move to the [[EditBoard screen|Application screens#EditBoard screen]].
+
+# Editboards screen
+It allows two update the properties of a specific board:
+* Board name
+* Board thumbnail
+* Board width (number of columns)
+* Board height (number of rows)
+* Selected flag (is this the board shown in [[Main screen|Application screens#Main screen]].
+The changes will only be saved to persistent memory when the "Confirm" button is clicked.
