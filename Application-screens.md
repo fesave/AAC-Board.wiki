@@ -1,3 +1,11 @@
+* [[Main screen|Application screens#Main screen]]
+* [[BoardList screen|Application screens#BoardList screen]]
+* [[EditBoard screen|Application screensEditBoard screen]]
+* [[EditBoardCells screen|Application screens#EditBoardCells screen]]
+* [[EditCell screen|Application screens#EditCell screen]]
+* [[SelectImage screen|Application screens#SelectImage screen]]
+* [[ChoosePicto screen|Application screens#ChoosePicto screen]]
+
 # Main screen
 It displays the currently selected board. When the user touches any cell, the associated image and text are copied to the output bar displayed on top.
 The user can touch as many cells as she wants. Images are added to the output bar sequentially.
