@@ -74,7 +74,7 @@ Back key and Confirm/Cancel/Delete buttons will move back to [[EditBoardCells sc
 
 Clicking on the cell's image will open the Select image screen.
 
-# Select Image screen
+# SelectImage screen
 It allows selecting an image from different sources:
 * Arasaac API
 * Camera
