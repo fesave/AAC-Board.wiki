@@ -1,5 +1,5 @@
 # Main screen
-It display the currently selected board. When the user touches any cell, the associated image and text are copied to the output bar displayed on top.
+It displays the currently selected board. When the user touches any cell, the associated image and text are copied to the output bar displayed on top.
 The user can touch as many cells as she wants. Images are added to the output bar sequentially.
 ## Buttons/menus
 - **Play** button: Speaks out the text currently shown in the output bar.
@@ -66,7 +66,7 @@ The title of the screen can be "New cell" or "Update cell".
 ## Buttons/menus
 - **Confirm** button: It saves changes to persistent memory.
 - **Cancel** button: It discards all the changes in the current screen.
-- Click on thumbnail: It opens Select image screen/dialog.
+- Click on image: It opens Select image screen/dialog.
 - **Menu** > _Delete_: Deletes the current cell.
 
 ## Navigation
@@ -80,10 +80,22 @@ It allows selecting an image from different sources:
 * Camera
 * Local storage
 
-In the initial version of the app, only Arasaac API is supported and no image is stored locally on the device. The app just stores the URL to images in Arasaac server.
+In the initial version of the app, only Arasaac API is supported and no image is stored locally on the device. The app just stores the URL of images in Arasaac server.
 
 ## Navigation
 Back key or "Confirm"/"Cancel" buttons will go back to the calling screen with the data of the selected image. 
 
+Arasaac button opens [[ChoosePicto screen|Application screens#ChoosePicto screen]]. 
 
+
+# ChoosePicto screen
+It enables searching the Arasaac API with a query string. When the user clicks on the Search button, the query is sent to the API and a list of related pictograms is retrieved and displayed.
+
+## Buttons
+- **Search** button: It uses Arasaac API to look for relevant pictograms using the string in the Search bar.
+- **Cancel** button: Returns to the calling screen without selecting any pictogram.
+- Click on any displayed pictogram: Returns to the calling screen with the info (URL, text) of the selected picotgram.
+
+## Navigation
+Always go back to the calling screen.
 
