@@ -49,3 +49,23 @@ It allows updating the content of any cell of a specific board. It shows the boa
 ## Navigation
 Back key will move back to [[EditBoard screen|Application screens#EditBoard screen]].
 Clicking on any cell will open the EditCell screen.
+
+
+# EditCell screen
+It allows updating the properties of a specific cell:
+* Cell text
+* Cell image
+
+The changes will only be saved to persistent memory when the "Confirm" button is clicked.
+
+The title of the screen can be "New cell" or "Update cell".
+
+## Buttons/menus
+- **Confirm** button: It saves changes to persistent memory.
+- **Cancel** button: It discards all the changes in the current screen.
+- Click on thumbnail: It opens Select image screen/dialog.
+- **Menu** > _Delete_: Deletes the current board
+
+## Navigation
+Back key and Confirm/Cancel/Delete buttons will move back to [[EditBoardCells screen|Application screens#EditBoardCells screen]]. 
+Clicking on the cell's image will open the Select image screen.
