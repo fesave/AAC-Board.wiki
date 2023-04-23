@@ -51,7 +51,7 @@ It allows updating the content of any cell of a specific board. It shows the boa
 ## Navigation
 Back key will move back to [[EditBoard screen|Application screens#EditBoard screen]].
 
-Clicking on any cell will open the EditCell screen.
+Clicking on any cell will open the [[EditCell screen|Application screens#EditCell screen]].
 
 
 # EditCell screen
