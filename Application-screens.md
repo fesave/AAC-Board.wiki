@@ -68,4 +68,5 @@ The title of the screen can be "New cell" or "Update cell".
 
 ## Navigation
 Back key and Confirm/Cancel/Delete buttons will move back to [[EditBoardCells screen|Application screens#EditBoardCells screen]]. 
+
 Clicking on the cell's image will open the Select image screen.
