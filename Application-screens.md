@@ -11,4 +11,4 @@ It shows the list of boards. Every item in the list shows a small thumbnail and 
 ## Buttons
 - *FAB* with a + sign creates a new board 
 ## Navigation
-Back key will move back to [[Main screen|Main scree]].
+Back key will move back to [[Main screen|Application Screens#Main screen]].
