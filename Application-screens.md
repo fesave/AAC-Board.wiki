@@ -19,7 +19,7 @@ Back key will move back to [[Main screen|Application screens#Main screen]].
 Clicking on the FAB button or on any board will move to the [[EditBoard screen|Application screens#EditBoard screen]].
 
 # EditBoard screen
-It allows to update the properties of a specific board:
+It allows updating the properties of a specific board:
 * Board name
 * Board thumbnail
 * Board width (number of columns)
@@ -38,9 +38,14 @@ The title of the screen can be "New board" or "Update board".
 - **Menu** > _Delete_: Deletes the current board
 
 ## Navigation
-Back key and Confirm/Cancel/Delete buttons will move back to [[BoardListscreen|Application screens#BoardList screen]].
+Back key and Confirm/Cancel/Delete buttons will move back to [[BoardList screen|Application screens#BoardList screen]].
 Clicking on the board's thumbnail image will open the Select image screen.
-Clicking on Edit Cells button will open the Edit Cells screen. 
+Clicking on Edit Cells button will open the [[EditBoardCells screen|Application screens#EditBoardCells screen]]. 
 
 
+# EditBoardCells screen
+It allows updating the content of any cell of a specific board. It shows the board with all its cells. The EditCell screen opens when the user touches a cell.
 
+## Navigation
+Back key will move back to [[EditBoard screen|Application screens#EditBoard screen]].
+Clicking on any cell will open the EditCell screen.
