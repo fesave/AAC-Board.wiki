@@ -62,11 +62,11 @@ Clicking on Create button will open the [[EditBoardCells screen|Application scre
 It allows updating the content of any cell of a specific board. It shows the board with all its cells. The EditCell screen opens when the user touches a cell.
 
 ## Navigation
-Back key and 'Save' button will move back to [[BoardsList screen|Application screens#BoardsList screen]].
+Back key and 'Save' button will move back to [[BoardsList screen|Application screens#boardslist screen]].
 
-'Delete' button will remove the current board and its cells from persistent memory and move back to [[BoardsList screen|Application screens#BoardsList screen]].
+'Delete' button will remove the current board and its cells from persistent memory and move back to [[BoardsList screen|Application screens#boardslist screen]].
 
-Clicking on any cell will open the [[EditCell screen|Application screens#EditCell screen]].
+Clicking on any cell will open the [[EditCell screen|Application screens#editcell screen]].
 
 
 # EditCell screen
@@ -79,14 +79,14 @@ It allows updating the properties of a specific cell:
 The changes will only be saved to persistent memory when the "Save" button is clicked.
 
 ## Buttons
-- **Save** button: It saves changes to persistent memory and go back to [[EditBoardCells screen|Application screens#EditBoardCells screen]].
-- **Cancel** button or back key: It discards all the changes in the current screen and go back to [[EditBoardCells screen|Application screens#EditBoardCells screen]].
-- Click on image: It opens [[SearchPictogram screen|Application screens#SearchPictogram screen]].
+- **Save** button: It saves changes to persistent memory and go back to [[EditBoardCells screen|Application screens#editboardcells screen]].
+- **Cancel** button or back key: It discards all the changes in the current screen and go back to [[EditBoardCells screen|Application screens#editboardcells screen]].
+- Click on image: It opens [[SearchPictogram screen|Application screens#searchpictogram screen]].
 
 ## Navigation
-Back key and Cancel/Save buttons will move back to [[EditBoardCells screen|Application screens#EditBoardCells screen]]. 
+Back key and Cancel/Save buttons will move back to [[EditBoardCells screen|Application screens#editboardcells screen]]. 
 
-Clicking on the cell's image will open the [[SearchPictogram screen|Application screens#SearchPictogram screen]].
+Clicking on the cell's image will open the [[SearchPictogram screen|Application screens#searchpictogram screen]].
 
 
 # SearchPictogram screen
