@@ -21,5 +21,5 @@ Refer to [[Application Screens|Application screens]] section for a detailed desc
 ![Slide2|alt="Boards list screen"](https://github.com/fesave/AAC-Board/assets/1650863/381fa8e5-0164-47a2-88e5-d85385b53208)
 ![Slide3|alt="New board screen"](https://github.com/fesave/AAC-Board/assets/1650863/51bec2bc-24db-4c31-a386-77e48721bc26)
 ![Slide4|alt="Search pictogram screen"](https://github.com/fesave/AAC-Board/assets/1650863/733939b1-20fe-4dbd-906b-059eed8fed5f)
-![Slide5|alt="Edit board cells screen"](https://github.com/fesave/AAC-Board/assets/1650863/67e3d864-ada7-4bf1-b52c-aedddaefa23a)
+![Slide5|alt="Edit board cells screen"](https://github.com/fesave/AAC-Board/assets/1650863/de0ac02c-c20a-41b7-bd80-88c37b11c14f)
 ![Slide6|alt="Edit cell screen"](https://github.com/fesave/AAC-Board/assets/1650863/c26380a3-5c23-43ff-bd7c-1307a59203d3)
