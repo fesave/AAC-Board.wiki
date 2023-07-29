@@ -1,4 +1,4 @@
-* [[Main screen|Application screens#Main screen]]
+* [[Main screen|Application screens#main screen]]
 * [[BoardsList screen|Application screens#BoardsList screen]]
 * [[NewBoard screen|Application screens#NewBoard screen]]
 * [[EditBoardCells screen|Application screens#EditBoardCells screen]]
