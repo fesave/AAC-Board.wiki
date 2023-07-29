@@ -14,7 +14,7 @@ The app is implemented in Kotlin according to these guidelines:
 * Retrofit for REST API requests
 * Room for local data storage and management
 
-# Sketches and screen flow
+# Screens and screen flow
 Refer to [[Application Screens|Application screens]] section for a detailed description.
 
 [[https://user-images.githubusercontent.com/1650863/231194914-2b31fe7a-9f77-44ab-930c-804dde1082f3.png|alt="Sketches of app screens and flow between screens"]]
