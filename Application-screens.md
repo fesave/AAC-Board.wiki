@@ -14,7 +14,7 @@ The user can touch as many cells as she wants. Images are added to the output ba
 - **Play** button: Speaks out the text corresponding to the pictograms currently shown in the output bar.
 - **Clear** button: Clears the content of the output bar.
 - **Delete** button: Removes the last pictogram added to the output bar.
-- **Menu** icon: Opens [[BoardsList screen|Application screens#BoardsList screen]] with all the boards defined in the app. 
+- **Menu** icon: Opens [[BoardsList screen|Application screens#boardslist screen]] with all the boards defined in the app. 
 
 # BoardsList screen
 ![Slide2|alt="Boards list screen"](https://github.com/fesave/AAC-Board/assets/1650863/eee95e57-46ae-4dba-bb22-a43021c0de40)
