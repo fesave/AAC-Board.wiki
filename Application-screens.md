@@ -1,9 +1,9 @@
 * [[Main screen|Application screens#main screen]]
-* [[BoardsList screen|Application screens#boardsList screen]]
-* [[NewBoard screen|Application screens#NewBoard screen]]
-* [[EditBoardCells screen|Application screens#EditBoardCells screen]]
-* [[EditCell screen|Application screens#EditCell screen]]
-* [[SearchPictogram screen|Application screens#SearchPictogram screen]]
+* [[BoardsList screen|Application screens#boardslist screen]]
+* [[NewBoard screen|Application screens#newboard screen]]
+* [[EditBoardCells screen|Application screens#editboardcells screen]]
+* [[EditCell screen|Application screens#editcell screen]]
+* [[SearchPictogram screen|Application screens#searchpictogram screen]]
 
 # Main screen
 ![Slide1|alt="Main screen"](https://github.com/fesave/AAC-Board/assets/1650863/71902e8d-0b85-4a53-9de7-c1c44de13963)
