@@ -17,6 +17,9 @@ The app is implemented in Kotlin according to these guidelines:
 # Screens and screen flow
 Refer to [[Application Screens|Application screens]] section for a detailed description.
 
-[[https://user-images.githubusercontent.com/1650863/231194914-2b31fe7a-9f77-44ab-930c-804dde1082f3.png|alt="Sketches of app screens and flow between screens"]]
-[[https://user-images.githubusercontent.com/1650863/231194736-a161c17e-959b-421d-a285-fbb771eb21e1.png|alt="Sketches of app screens - continuation"]]
-
+![Slide1|alt="Main screen"](https://github.com/fesave/AAC-Board/assets/1650863/7ea2be75-e89d-4e86-9361-e14e440b98e0)
+![Slide2|alt="Boards list screen"](https://github.com/fesave/AAC-Board/assets/1650863/381fa8e5-0164-47a2-88e5-d85385b53208)
+![Slide3|alt="New board screen"](https://github.com/fesave/AAC-Board/assets/1650863/51bec2bc-24db-4c31-a386-77e48721bc26)
+![Slide4|alt="Search pictogram screen"](https://github.com/fesave/AAC-Board/assets/1650863/733939b1-20fe-4dbd-906b-059eed8fed5f)
+![Slide5|alt="Edit board cells screen"](https://github.com/fesave/AAC-Board/assets/1650863/67e3d864-ada7-4bf1-b52c-aedddaefa23a)
+![Slide6|alt="Edit cell screen"](https://github.com/fesave/AAC-Board/assets/1650863/c26380a3-5c23-43ff-bd7c-1307a59203d3)
