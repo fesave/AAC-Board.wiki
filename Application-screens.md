@@ -26,11 +26,11 @@ The currently selected board, i.e. the board displayed on the main screen, is hi
 ## Buttons
 - **FAB** ('+' sign): It creates a new board 
 ## Navigation
-Back key will move back to [[Main screen|Application screens#Main screen]].
+Back key will move back to [[Main screen|Application screens#main screen]].
 
-Clicking on the FAB button will move to the [[NewBoard screen|Application screens#NewBoard screen]].
+Clicking on the FAB button will move to the [[NewBoard screen|Application screens#newboard screen]].
 
-Clicking on the '>' sign at the right side of a listed board will move to the [[EditBoardCells screen|Application screens#EditBoardCells screen]].
+Clicking on the '>' sign at the right side of a listed board will move to the [[EditBoardCells screen|Application screens#editboardcells screen]].
 
 # NewBoard screen
 ![Slide3|alt="New board screen"](https://github.com/fesave/AAC-Board/assets/1650863/a613f080-3c5b-4605-9864-2e6961a5de9b)
@@ -44,16 +44,16 @@ It allows updating the properties of a specific board:
 The changes will only be saved to persistent memory when the "Create" button is clicked.
 
 ## Buttons
-- **Create** button: It saves changes to persistent memory and moves to [[EditBoardCells screen|Application screens#EditBoardCells screen]].
-- **Cancel** button: It discards all the changes in the current screen and moves back to [[BoardsList screen|Application screens#BoardsList screen]].
-- Click on thumbnail: It opens [[SearchPictogran screen|Application screens#SearchPictogram screen]].
+- **Create** button: It saves changes to persistent memory and moves to [[EditBoardCells screen|Application screens#editboardcells screen]].
+- **Cancel** button: It discards all the changes in the current screen and moves back to [[BoardsList screen|Application screens#boardslist screen]].
+- Click on thumbnail: It opens [[SearchPictogran screen|Application screens#searchpictogram screen]].
 
 ## Navigation
-Back key and Cancel button will move back to [[BoardsList screen|Application screens#BoardsList screen]].
+Back key and Cancel button will move back to [[BoardsList screen|Application screens#boardslist screen]].
 
-Clicking on the board's thumbnail image will open [[SearchPictogram screen|Application screens#SearchPictogram screen]].
+Clicking on the board's thumbnail image will open [[SearchPictogram screen|Application screens#searchpictogram screen]].
 
-Clicking on Create button will open the [[EditBoardCells screen|Application screens#EditBoardCells screen]]. 
+Clicking on Create button will open the [[EditBoardCells screen|Application screens#editboardcells screen]]. 
 
 
 # EditBoardCells screen
